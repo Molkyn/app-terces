@@ -1,17 +1,11 @@
-# terces
+# Aplicativo Terces 
+## Aplicativo focado em trabalho terceirizado, onde você procura contratante e empregado
 
-A new Flutter project.
+## aplicativo produzido em:
+- Flutter (version 3.41.9)
+- Dart (version 3.11.5)
+- API SharedPreference
+- Git (version 2.54.0)
 
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## APP
+Um local pensando para contratantes e empregados, onde o aplicativo tem com o objetivo de melhorar a negociação com base de um chat de texto rápido e funcional. focamos também em segurança com base de Login/Cadastro juntando Segurança e Agilidade com a autenticação do Google/Facebook.
